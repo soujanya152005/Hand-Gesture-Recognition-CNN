@@ -1,0 +1,318 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #f5eaff, #e0f2fe);
+  color: #1e1b4b;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 30px;
+}
+
+/* Header */
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+  background: linear-gradient(120deg, #4f46e5, #9333ea, #ec4899);
+  border-radius: 22px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 30px rgba(79, 70, 229, 0.25);
+}
+
+header h1 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+header p {
+  font-size: 17px;
+  color: #f3e8ff;
+}
+
+/* Dashboard */
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+}
+
+.camera-card,
+.result-card,
+.gesture-list {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 28px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(79, 70, 229, 0.12);
+  border: 1px solid #e0e7ff;
+}
+
+h2 {
+  margin-bottom: 22px;
+  color: #4338ca;
+}
+
+/* Camera */
+
+.camera-screen {
+  height: 320px;
+  background: linear-gradient(135deg, #1e1b4b, #312e81);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 16px;
+  margin-bottom: 22px;
+  overflow: hidden;
+}
+
+/* Buttons */
+
+button {
+  background: linear-gradient(120deg, #4f46e5, #9333ea);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(79, 70, 229, 0.25);
+}
+
+button:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(120deg, #3730a3, #7e22ce);
+}
+
+/* Recognition Result */
+
+.result-card h3 {
+  font-size: 29px;
+  color: #9333ea;
+  margin: 30px 0;
+  text-transform: capitalize;
+}
+
+.result-card p {
+  font-size: 17px;
+  font-weight: bold;
+  color: #475569;
+}
+
+.progress {
+  height: 15px;
+  background: #e9d5ff;
+  border-radius: 20px;
+  margin-top: 18px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #6366f1, #a855f7, #ec4899);
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+/* Gesture Cards */
+
+.gesture-list {
+  margin-top: 28px;
+}
+
+.gesture-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+}
+
+.gesture-item {
+  background: linear-gradient(135deg, #ede9fe, #fce7f3);
+  color: #6d28d9;
+  padding: 24px 12px;
+  text-align: center;
+  border-radius: 14px;
+  font-weight: bold;
+  border: 1px solid #ddd6fe;
+  transition: 0.3s;
+}
+
+.gesture-item:hover {
+  transform: translateY(-5px);
+  background: linear-gradient(135deg, #c4b5fd, #fbcfe8);
+}
+
+/* Footer */
+
+footer {
+  text-align: center;
+  margin-top: 30px;
+  padding: 20px;
+  color: #64748b;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .app {
+    padding: 15px;
+  }
+
+  header h1 {
+    font-size: 26px;
+  }
+
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .gesture-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .camera-screen {
+    height: 250px;
+  }
+}
+
+
+.history-card {
+  background: white;
+  padding: 28px;
+  border-radius: 20px;
+  margin-top: 28px;
+  box-shadow: 0 8px 25px rgba(79, 70, 229, 0.12);
+  border: 1px solid #e0e7ff;
+}
+
+.empty-history {
+  text-align: center;
+  color: #94a3b8;
+  padding: 25px;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px;
+  border-radius: 12px;
+  background: linear-gradient(120deg, #eef2ff, #fce7f3);
+}
+
+.history-item h3 {
+  color: #6d28d9;
+  text-transform: capitalize;
+}
+
+.history-item p {
+  color: #64748b;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.history-confidence {
+  color: #059669;
+  font-weight: bold;
+}
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.clear-button {
+  background: linear-gradient(120deg, #ef4444, #db2777);
+  padding: 11px 18px;
+  border-radius: 10px;
+  color: white;
+  font-size: 14px;
+}
+
+.clear-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* GESTURE STATISTICS */
+
+.statistics-card {
+  background: white;
+  padding: 28px;
+  border-radius: 20px;
+  margin-top: 28px;
+  box-shadow: 0 8px 25px rgba(79, 70, 229, 0.12);
+  border: 1px solid #e0e7ff;
+}
+
+.total-count {
+  color: #7c3aed;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.statistics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.stat-item {
+  padding: 18px;
+  background: #f8f7ff;
+  border-radius: 14px;
+}
+
+.stat-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  color: #4338ca;
+  font-weight: bold;
+}
+
+.stat-bar {
+  height: 13px;
+  background: #e5e7eb;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.stat-fill {
+  height: 100%;
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.stat-item p {
+  margin-top: 9px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .statistics-grid {
+    grid-template-columns: 1fr;
+  }
+}
