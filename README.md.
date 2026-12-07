@@ -1,0 +1,83 @@
+# Hand Gesture Recognition Using CNN
+
+## Project Overview
+Hand Gesture Recognition Using Convolutional Neural Network (CNN) is an AI and computer vision project that identifies human hand gestures using a webcam.
+
+The system uses a CNN deep learning model to recognize five hand gestures in real time.
+
+## Supported Gestures
+1. Fist
+2. Open Palm
+3. Pointing
+4. Thumbs Up
+5. Victory
+
+## Technologies Used
+
+### Machine Learning and Backend
+- Python
+- TensorFlow and Keras
+- OpenCV
+- Flask
+- NumPy
+
+### Frontend
+- React.js
+- HTML
+- CSS
+- JavaScript
+- Vite
+
+## Project Features
+- Real-time hand gesture recognition
+- Webcam-based detection
+- CNN-based image classification
+- Prediction confidence display
+- Gesture statistics
+- Prediction history
+
+## Project Structure
+- `app.py` – Flask backend and prediction API
+- `hand_gesture_model.keras` – Trained CNN model
+- `train_model.py` – Model training
+- `prepare_data.py` – Dataset preparation
+- `frontend/` – React frontend application
+
+## How to Run the Project
+
+### 1. Start the Backend
+Activate your Python virtual environment and install the required packages.
+
+```bash
+pip install tensorflow opencv-python flask flask-cors numpy
+```
+
+Run:
+
+```bash
+python app.py
+```
+
+Backend address: `http://127.0.0.1:5000`
+
+### 2. Start the Frontend
+
+Open a new terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the local URL displayed in the terminal, usually `http://localhost:5173`.
+
+## Future Enhancements
+- Increase the dataset size
+- Improve recognition accuracy
+- Add more hand gestures
+- Support different lighting conditions
+- Explore mobile application integration
+
+## Author
+Developed as an academic project on Artificial Intelligence and Computer Vision.
